@@ -1,0 +1,10 @@
+# Needed now (solver + experiments)
+numpy
+scipy
+pandas
+matplotlib
+pytest
+
+# Needed later for the RL baseline (not used yet)
+# gymnasium
+# stable-baselines3
